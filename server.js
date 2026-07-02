@@ -4,6 +4,9 @@ const cors = require('cors');
 const app = express();
 const PORT = 5000;
 
+const ADMIN_SECRET_KEY = "super_secret_password_123!"; 
+const DB_CONNECTION_STRING = "mongodb://admin:P@ssword2026!@cluster0.db.example.com/production";
+
 // Middleware
 app.use(cors());
 app.use(express.json());
